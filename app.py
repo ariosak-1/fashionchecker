@@ -1,6 +1,7 @@
 """The web page: pick a look (or add your own photo), press Search now,
 and see matches sorted by the detail check. Daily results show here too."""
 import html
+import os
 import threading
 import queue
 
@@ -90,4 +91,6 @@ with gr.Blocks(css=CSS, title="Fashion Finder") as demo:
     demo.load(show_saved, look, results)
 
 if __name__ == "__main__":
-    demo.queue().launch(server_name="0.0.0.0", server_port=7860)
+    pw = os.environ.get("FF_PASSWORD")
+    demo.queue().launch(server_name="0.0.0.0", server_port=7860,
+                        auth=(os.environ.get("FF_USER", "ari"), pw) if pw else None)
