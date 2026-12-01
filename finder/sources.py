@@ -81,7 +81,8 @@ async def _search_site(ctx, site: Site, query: str, log) -> list[Listing]:
             await page.mouse.wheel(0, 2500)
             await page.wait_for_timeout(1200)
         rows = await page.evaluate(EXTRACT_JS, site.link_pattern)
-        log(f"{site.name} · “{query}”: {len(rows)} listings")
+        note = "" if rows else f" (page title: {(await page.title())[:60]!r})"
+        log(f"{site.name} · “{query}”: {len(rows)} listings{note}")
         return [Listing(source=site.name, **r) for r in rows]
     except Exception as e:  # one site failing never stops the search
         log(f"{site.name} · “{query}”: skipped ({type(e).__name__})")

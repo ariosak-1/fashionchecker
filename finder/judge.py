@@ -67,4 +67,5 @@ def judge(look: dict, ref_images: list, candidate: Image.Image, title: str) -> d
             out["verdict"] = "lookalike"
         return out
     except Exception as e:
+        print(f"Detail check failed: {type(e).__name__}: {str(e)[:300]}")
         return {"verdict": "unchecked", "confidence": 0, "reason": f"Detail check failed: {type(e).__name__}"}
