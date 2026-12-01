@@ -1,0 +1,23 @@
+name: Deploy page
+on:
+  push:
+    branches: [main]
+    paths: ["cloudflare/**", ".github/workflows/deploy-page.yml"]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" .
+      - uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: cloudflare
+          secrets: |
+            FFPASSWORD
+            GH_TOKEN
+        env:
+          FFPASSWORD: ${{ secrets.FFPASSWORD }}
+          GH_TOKEN: ${{ secrets.GH_READ_TOKEN }}

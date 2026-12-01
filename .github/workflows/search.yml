@@ -1,0 +1,56 @@
+name: Search
+on:
+  workflow_dispatch:
+    inputs:
+      look:
+        description: Look to search for (folder name in looks/, or all)
+        default: all
+  schedule:
+    - cron: "0 11 * * *"   # every morning, 6 AM New York
+permissions:
+  contents: write
+concurrency:
+  group: search
+  cancel-in-progress: false
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      REPO_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+    steps:
+      - name: Get the code and saved results
+        run: |
+          git clone --depth 1 "$REPO_URL" .
+          git clone --depth 1 --branch results "$REPO_URL" data || (mkdir -p data && cd data && git init --object-format=sha256 -b results && git remote add origin "$REPO_URL")
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+            ~/.u2net
+          key: deps-${{ hashFiles('requirements.txt') }}
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Search
+        run: python run_search.py "${{ inputs.look || 'all' }}"
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      - name: Save results
+        if: always()
+        run: |
+          cd data
+          [ -f results.json ] || exit 0
+          git config user.name "fashionfinder"
+          git config user.email "actions@users.noreply.github.com"
+          git add results.json
+          git commit -q -m "results $(date -u +'%Y-%m-%d %H:%M')" || exit 0
+          git push origin results

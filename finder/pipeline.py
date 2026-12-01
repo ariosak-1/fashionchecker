@@ -36,13 +36,16 @@ def run(look_id: str, extra_refs: list | None = None, log=print, sites=None) -> 
     log(f"Searching for: {look['name']} ({len(ref_images)} reference photos)")
 
     data = store.load()
-    seen = data.setdefault(look_id, {})
+    data["looks"][look_id] = look["name"]
+    seen = data["results"].setdefault(look_id, {})
 
     listings = sources.collect_sync(look["queries"], log=log, sites=sites)
     fresh = [l for l in listings if l.url not in seen]
     log(f"{len(listings)} listings found, {len(fresh)} not seen before")
     if not fresh:
         log("Nothing new since the last search")
+        data["last_run"] = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
+        store.save(data)
         return []
 
     log("Loading image model…")
@@ -73,13 +76,9 @@ def run(look_id: str, extra_refs: list | None = None, log=print, sites=None) -> 
         else:
             rec["verdict"] = "not_shortlisted"
         seen[rec["url"]] = rec
+    data["last_run"] = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime())
     store.save(data)
     hits = [r for r in new if r["verdict"] in ("exact", "same_collection")]
     log(f"Done: {len(new)} checked, {len(hits)} worth a look")
     return new
 
-
-def saved_results(look_id: str) -> list[dict]:
-    rows = [r for r in store.load().get(look_id, {}).values() if r.get("verdict") != "not_shortlisted"]
-    order = {"exact": 0, "same_collection": 1, "unchecked": 2, "lookalike": 3, "no": 4}
-    return sorted(rows, key=lambda r: (order.get(r.get("verdict"), 5), -r.get("score", 0)))
