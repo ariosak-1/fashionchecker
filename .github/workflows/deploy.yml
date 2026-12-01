@@ -19,4 +19,5 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          FF_PASSWORD: ${{ secrets.FF_PASSWORD }}
+          FF_PASSWORD: ${{ secrets.FFPASSWORD }}
+          GH_READ_TOKEN: ${{ secrets.GH_READ_TOKEN }}

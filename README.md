@@ -1,10 +1,3 @@
----
-title: Fashion Finder
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # Fashion Finder
 
 Finds a specific archive fashion piece for sale across resale sites, starting from photos.
@@ -36,6 +29,8 @@ copied from `looks/dior-fw03-kimono-bomber/look.json`, then edit its name, check
 | Name | What for | Needed |
 |---|---|---|
 | `HF_TOKEN` | Hugging Face write token: hosts the page and stores results | Yes |
+| `FFPASSWORD` | Password for the web page (username `ari`) | Yes |
+| `GH_READ_TOKEN` | Read-only GitHub token so the public page can build without showing the code | Yes |
 | `GEMINI_API_KEY` | Google AI Studio key: the detail check | Recommended |
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Daily alerts | Optional |
 
