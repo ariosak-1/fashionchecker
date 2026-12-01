@@ -19,8 +19,9 @@ for key in ("HF_TOKEN", "GEMINI_API_KEY", "GEMINI_MODEL", "FF_PASSWORD", "GH_REA
         api.add_space_secret(space, key, os.environ[key])
 
 with tempfile.TemporaryDirectory() as tmp:
-    for f in ("Dockerfile", "README.md"):
-        (pathlib.Path(tmp) / f).write_text((pathlib.Path("space") / f).read_text())
+    (pathlib.Path(tmp) / "Dockerfile").write_text(pathlib.Path("space/Dockerfile").read_text())
+    # Hugging Face reads a Space's settings from this file; it lives only on the Space.
+    (pathlib.Path(tmp) / "README.md").write_text("---\ntitle: Fashion Finder\nsdk: docker\napp_port: 7860\n---\n")
     (pathlib.Path(tmp) / "version.txt").write_text(os.environ.get("GITHUB_SHA", "local"))
     api.upload_folder(folder_path=tmp, repo_id=space, repo_type="space",
                       delete_patterns=["*", "**/*"], commit_message="update")
