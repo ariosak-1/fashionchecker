@@ -1,0 +1,20 @@
+{
+  "name": "Dior FW2003 kimono bomber (Galliano)",
+  "description": "Red satin oversized bomber with Japanese print: temari balls, folding fans, gold starburst roundels, chrysanthemum and cherry blossom sprays. Balloon sleeves, red ribbed knit stand collar, cuffs and hem, gold-tone front zip. On the runway it was styled with a separate red fox fur stole and looks orange under stage light.",
+  "checklist": [
+    "Print: temari balls, folding fans, gold starburst roundels and florals on red satin",
+    "Shape: oversized bomber, dropped shoulder, very full balloon sleeves",
+    "Trim: red ribbed knit stand collar, cuffs and hem",
+    "Closure: gold-tone front zip"
+  ],
+  "ignore": [
+    "A fur stole or collar (styled separately on the runway)",
+    "Overall colour cast: stage light makes the red look orange"
+  ],
+  "queries": {
+    "en": ["dior galliano bomber", "dior galliano kimono jacket", "dior 2003 jacket", "christian dior satin bomber", "dior japanese print jacket", "galliano dior jacket red"],
+    "fr": ["blouson dior galliano", "veste dior soie imprimé"],
+    "ja": ["ディオール ガリアーノ ブルゾン", "ディオール ガリアーノ 和柄", "ディオール 着物 ジャケット"],
+    "it": ["giubbotto dior galliano"]
+  }
+}
