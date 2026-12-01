@@ -8,7 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - name: Get the code (repo uses SHA-256, which actions/checkout can't read)
+        run: |
+          git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" src
+          shopt -s dotglob && mv src/* . && rm -rf src
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
