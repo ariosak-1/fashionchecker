@@ -49,6 +49,15 @@ def run(look_id: str, extra_refs: list | None = None, log=print, sites=None) -> 
     data["looks"][look_id] = look["name"]
     seen = data["results"].setdefault(look_id, {})
 
+    retry = [r for r in seen.values() if r.get("verdict") == "unchecked"] if judge.available() else []
+    if retry:
+        log(f"Re-checking {len(retry)} earlier finds that missed the detail check")
+        for r in retry:
+            im = match.fetch_image(r["image_url"])
+            if im is not None:
+                r.update(judge.judge(look, ref_images, im, r.get("title", "")))
+        store.save(data)
+
     listings = sources.collect_sync(look["queries"], log=log, sites=sites)
     fresh = [l for l in listings if l.url not in seen]
     log(f"{len(listings)} listings found, {len(fresh)} not seen before")

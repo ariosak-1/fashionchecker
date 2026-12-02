@@ -11,7 +11,8 @@ import os
 
 from PIL import Image
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+# First that answers wins; the lite model is the fallback when the main one is busy.
+MODELS = [m for m in (os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash", "gemini-3.5-flash-lite") if m]
 VERDICTS = ("exact", "same_collection", "lookalike", "no")
 
 PROMPT = """You are an expert archive-fashion authenticator.
@@ -40,6 +41,19 @@ def _jpeg(im: Image.Image) -> bytes:
     return b.getvalue()
 
 
+def _generate(client, parts, temperature):
+    from google.genai import types
+    last = None
+    for model in MODELS:
+        try:
+            return client.models.generate_content(
+                model=model, contents=parts,
+                config=types.GenerateContentConfig(response_mime_type="application/json", temperature=temperature))
+        except Exception as e:
+            last = e
+    raise last
+
+
 def available() -> bool:
     return bool(os.environ.get("GEMINI_API_KEY"))
 
@@ -58,10 +72,7 @@ def judge(look: dict, ref_images: list, candidate: Image.Image, title: str) -> d
     parts = [text] + [types.Part.from_bytes(data=_jpeg(im), mime_type="image/jpeg") for im in ref_images]
     parts.append(types.Part.from_bytes(data=_jpeg(candidate), mime_type="image/jpeg"))
     try:
-        resp = client.models.generate_content(
-            model=MODEL, contents=parts,
-            config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0),
-        )
+        resp = _generate(client, parts, 0)
         out = json.loads(resp.text)
         if out.get("verdict") not in VERDICTS:
             out["verdict"] = "lookalike"
@@ -93,10 +104,7 @@ def describe(name: str, notes: str, images: list) -> dict | None:
     parts = [DESCRIBE.format(name=name, notes=notes or "none")]
     parts += [types.Part.from_bytes(data=_jpeg(im), mime_type="image/jpeg") for im in images[:6]]
     try:
-        resp = client.models.generate_content(
-            model=MODEL, contents=parts,
-            config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.2),
-        )
+        resp = _generate(client, parts, 0.2)
         out = json.loads(resp.text)
         return out if isinstance(out.get("queries"), dict) else None
     except Exception as e:
