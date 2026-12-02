@@ -19,7 +19,7 @@ jobs:
               print([m.name for m in c.models.list() if "flash" in m.name][:15])
           except Exception as e:
               print("list failed:", e)
-          for m in ("gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest"):
+          for m in ("gemini-3.8-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"):
               try:
                   print(m, "->", c.models.generate_content(model=m, contents="Say ok").text.strip()[:20])
               except Exception as e:

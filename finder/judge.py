@@ -11,7 +11,7 @@ import os
 
 from PIL import Image
 
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 VERDICTS = ("exact", "same_collection", "lookalike", "no")
 
 PROMPT = """You are an expert archive-fashion authenticator.
