@@ -7,17 +7,18 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - name: Get the code
         run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" .
-      - uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          workingDirectory: cloudflare
-          secrets: |
-            FFPASSWORD
-            GH_TOKEN
+      - name: Publish the page, then give it its secrets
+        working-directory: cloudflare
+        run: |
+          npx --yes wrangler@4 deploy
+          printf '%s' "$FFPASSWORD" | npx --yes wrangler@4 secret put FFPASSWORD
+          printf '%s' "$GH_TOKEN" | npx --yes wrangler@4 secret put GH_TOKEN
         env:
           FFPASSWORD: ${{ secrets.FFPASSWORD }}
           GH_TOKEN: ${{ secrets.GH_READ_TOKEN }}
