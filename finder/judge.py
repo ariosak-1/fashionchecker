@@ -69,3 +69,36 @@ def judge(look: dict, ref_images: list, candidate: Image.Image, title: str) -> d
     except Exception as e:
         print(f"Detail check failed: {type(e).__name__}: {str(e)[:300]}")
         return {"verdict": "unchecked", "confidence": 0, "reason": f"Detail check failed: {type(e).__name__}"}
+
+
+DESCRIBE = """You are an archive-fashion expert helping find one specific garment for sale on resale sites.
+Name given by the owner: "{name}". Owner's notes: "{notes}".
+The images are photos of this exact garment (runway, resale or close-ups).
+Return JSON with:
+- "name": a clear name (designer, season if known, garment)
+- "description": 2 sentences describing exactly what it looks like
+- "checklist": 4 to 6 short identifying details a seller's photo would show (print, cut, trims, closure, hardware)
+- "ignore": differences caused by styling or lighting to ignore (may be empty)
+- "queries": search phrases sellers would actually use, as {{"en": [6], "fr": [2], "it": [1], "ja": [3]}}; include designer and garment type, some with season or year, some describing the look without the designer."""
+
+
+def describe(name: str, notes: str, images: list) -> dict | None:
+    """Writes a look's checklist and search terms from its photos."""
+    if not available():
+        return None
+    from google import genai
+    from google.genai import types
+
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    parts = [DESCRIBE.format(name=name, notes=notes or "none")]
+    parts += [types.Part.from_bytes(data=_jpeg(im), mime_type="image/jpeg") for im in images[:6]]
+    try:
+        resp = client.models.generate_content(
+            model=MODEL, contents=parts,
+            config=types.GenerateContentConfig(response_mime_type="application/json", temperature=0.2),
+        )
+        out = json.loads(resp.text)
+        return out if isinstance(out.get("queries"), dict) else None
+    except Exception as e:
+        print(f"Couldn't write search terms: {type(e).__name__}: {str(e)[:300]}")
+        return None

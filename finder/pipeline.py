@@ -33,9 +33,19 @@ def load_look(look_id: str):
 def run(look_id: str, extra_refs: list | None = None, log=print, sites=None) -> list[dict]:
     look, ref_paths = load_look(look_id)
     ref_images = [Image.open(p).convert("RGB") for p in ref_paths] + list(extra_refs or [])
+    data = store.load()
+    if "queries" not in look:  # a piece added from the page: write its search terms once, then reuse them
+        profile = data.setdefault("profiles", {}).get(look_id)
+        if not profile:
+            log("Writing search terms and checklist from the photos…")
+            profile = judge.describe(look["name"], look.get("notes", ""), ref_images)
+            if profile:
+                data["profiles"][look_id] = profile
+        if not profile:
+            profile = {"queries": {"en": [look["name"]]}, "checklist": [], "description": look.get("notes", "")}
+        look = {**profile, **{k: v for k, v in look.items() if k != "auto"}, "name": look["name"]}
     log(f"Searching for: {look['name']} ({len(ref_images)} reference photos)")
 
-    data = store.load()
     data["looks"][look_id] = look["name"]
     seen = data["results"].setdefault(look_id, {})
 
