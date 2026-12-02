@@ -13,6 +13,17 @@ jobs:
     steps:
       - name: Get the code
         run: git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" .
+      - name: Make sure the account has a free workers.dev address
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/subdomain"
+          auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          have=$(curl -s -H "$auth" "$api" | jq -r '.result.subdomain // empty')
+          if [ -n "$have" ]; then echo "Address: $have.workers.dev"; exit 0; fi
+          for name in archive-finder "archive-finder-$RANDOM" "archive-finder-$RANDOM"; do
+            ok=$(curl -s -X PUT -H "$auth" -H "Content-Type: application/json" "$api" -d "{\"subdomain\":\"$name\"}" | jq -r .success)
+            if [ "$ok" = true ]; then echo "Address: $name.workers.dev"; exit 0; fi
+          done
+          echo "Couldn't set up a workers.dev address"; exit 1
       - name: Publish the page, then give it its secrets
         working-directory: cloudflare
         run: |
