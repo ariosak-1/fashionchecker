@@ -27,8 +27,8 @@ Ignore these differences, they come from styling or lighting:
 The LAST image is a photo from a resale listing titled: "{title}".
 Decide what the listing is:
 - "exact": the same garment (same print AND same cut and details)
-- "same_collection": same print or clearly the same season and designer, but a different garment
-- "lookalike": similar look but not this designer or collection
+- "same_collection": a different garment that uses this exact print/fabric, or is unmistakably from the same designer AND same season
+- "lookalike": anything else that looks similar, including the same designer from a different season or a different print
 - "no": unrelated
 Answer only JSON: {{"verdict": one of exact|same_collection|lookalike|no, "confidence": 0-1, "reason": one short sentence naming the details you checked}}"""
 

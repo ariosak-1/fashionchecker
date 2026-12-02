@@ -32,13 +32,13 @@ class Site:
 
 
 SITES = [
-    Site("Vestiaire Collective", "https://www.vestiairecollective.com/search/?q={q}", r"vestiairecollective\.com/.+-\d+\.shtml", ("en", "fr", "it")),
-    Site("Grailed", "https://www.grailed.com/shop?query={q}", r"grailed\.com/listings/\d+", ("en",)),
-    Site("1stDibs", "https://www.1stdibs.com/search/?q={q}", r"1stdibs\.com/fashion/.+/id-v_\d+", ("en",)),
-    Site("The RealReal", "https://www.therealreal.com/products?keywords={q}", r"therealreal\.com/products/.+", ("en",)),
-    Site("Vinted", "https://www.vinted.com/catalog?search_text={q}", r"vinted\.[a-z.]+/items/\d+", ("en", "fr", "it")),
+    # Site("Vestiaire Collective", "https://www.vestiairecollective.com/search/?q={q}", r"vestiairecollective\.com/.+-\d+\.shtml", ("en", "fr", "it")),  # blocks automated visitors
+    # Site("Grailed", "https://www.grailed.com/shop?query={q}", r"grailed\.com/listings/\d+", ("en",)),  # blocks automated visitors
+    # Site("1stDibs", "https://www.1stdibs.com/search/?q={q}", r"1stdibs\.com/fashion/.+/id-v_\d+", ("en",)),  # blocks automated visitors
+    # Site("The RealReal", "https://www.therealreal.com/products?keywords={q}", r"therealreal\.com/products/.+", ("en",)),  # blocks automated visitors
+    # Site("Vinted", "https://www.vinted.com/catalog?search_text={q}", r"vinted\.[a-z.]+/items/\d+", ("en", "fr", "it")),  # blocks automated visitors
     Site("Poshmark", "https://poshmark.com/search?query={q}", r"poshmark\.com/listing/.+", ("en",)),
-    Site("eBay", "https://www.ebay.com/sch/i.html?_nkw={q}", r"ebay\.com/itm/\d+", ("en",)),
+    # Site("eBay", "https://www.ebay.com/sch/i.html?_nkw={q}", r"ebay\.com/itm/\d+", ("en",)),  # blocks automated visitors
     Site("Mercari Japan", "https://jp.mercari.com/search?keyword={q}", r"jp\.mercari\.com/(item|shops/product)/\w+", ("ja",)),
     Site("Yahoo Auctions JP", "https://auctions.yahoo.co.jp/search/search?p={q}", r"auctions?\.yahoo\.co\.jp/jp/auction/\w+|page\.auctions\.yahoo\.co\.jp/jp/auction/\w+", ("ja",)),
     Site("Rakuten Rakuma", "https://fril.jp/s?query={q}", r"item\.fril\.jp/\w+", ("ja",)),
