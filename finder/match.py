@@ -35,13 +35,27 @@ def cut_out(im: Image.Image) -> Image.Image:
     return white.crop(box) if box else white
 
 
-def embed(im: Image.Image) -> torch.Tensor:
+def embed_batch(images, cut=True) -> torch.Tensor:
+    """Fingerprints for many photos at once. cut=False skips background removal (fast first pass)."""
     proc, model, _ = _models()
-    im = cut_out(im.convert("RGB"))
-    with torch.no_grad():
-        h = model(**proc(images=im, return_tensors="pt")).last_hidden_state
-    v = torch.cat([h[:, 0], h[:, 1:].mean(1)], dim=-1)[0]
-    return v / v.norm()
+    images = [cut_out(im.convert("RGB")) if cut else im.convert("RGB") for im in images]
+    out = []
+    for i in range(0, len(images), 16):
+        with torch.no_grad():
+            h = model(**proc(images=images[i:i + 16], return_tensors="pt")).last_hidden_state
+        v = torch.cat([h[:, 0], h[:, 1:].mean(1)], dim=-1)
+        out.append(v / v.norm(dim=-1, keepdim=True))
+    return torch.cat(out) if out else torch.empty(0)
+
+
+def embed(im: Image.Image, cut=True) -> torch.Tensor:
+    return embed_batch([im], cut)[0]
+
+
+def fetch_images(urls, workers=16):
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(workers) as ex:
+        return list(ex.map(fetch_image, urls))
 
 
 def fetch_image(url: str, timeout=20) -> Image.Image | None:
@@ -55,8 +69,8 @@ def fetch_image(url: str, timeout=20) -> Image.Image | None:
         return None
 
 
-def reference_vectors_from_images(images) -> torch.Tensor:
-    return torch.stack([embed(im) for im in images])
+def reference_vectors_from_images(images, cut=True) -> torch.Tensor:
+    return embed_batch(images, cut)
 
 
 def score(vec: torch.Tensor, refs: torch.Tensor) -> float:

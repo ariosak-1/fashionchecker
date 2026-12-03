@@ -15,6 +15,7 @@ from . import judge, match, sources, store
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LOOKS = ROOT / "looks"
 TOP_K = int(os.environ.get("FF_TOP_K", "20"))
+SECOND_PASS = int(os.environ.get("FF_SECOND_PASS", "80"))
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 
 
@@ -67,17 +68,24 @@ def run(look_id: str, extra_refs: list | None = None, log=print, sites=None) -> 
         store.save(data)
         return []
 
-    log("Loading image model…")
+    log(f"Downloading {len(fresh)} photos…")
+    images = match.fetch_images([l.image_url for l in fresh])
+    pairs = [(l, im) for l, im in zip(fresh, images) if im is not None]
+    if not pairs:
+        log("No photos could be downloaded")
+        return []
+
+    # Fast first pass on whole photos, then the slower cut-out comparison only for the closest ones.
+    log("Quick image pass…")
+    quick = match.embed_batch([im for _, im in pairs], cut=False) @ match.reference_vectors_from_images(ref_images, cut=False).T
+    order = quick.max(dim=1).values.argsort(descending=True).tolist()
+    keep = [pairs[i] for i in order[:SECOND_PASS]]
+    log(f"Close comparison of the top {len(keep)}…")
     refs = match.reference_vectors_from_images(ref_images)
-    scored = []
-    for i, l in enumerate(fresh, 1):
-        im = match.fetch_image(l.image_url)
-        if im is None:
-            continue
-        scored.append((match.score(match.embed(im), refs), l, im))
-        if i % 25 == 0:
-            log(f"Scanned {i}/{len(fresh)} photos")
+    close = match.embed_batch([im for _, im in keep]) @ refs.T
+    scored = [(float(close[i].max()), l, im) for i, (l, im) in enumerate(keep)]
     scored.sort(key=lambda t: t[0], reverse=True)
+    scored += [(float(quick[i].max()), pairs[i][0], None) for i in order[SECOND_PASS:]]
 
     now = time.strftime("%Y-%m-%d %H:%M")
     new = []
