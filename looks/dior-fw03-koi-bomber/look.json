@@ -11,9 +11,27 @@
     "Stage lighting making the green look brighter or more yellow"
   ],
   "queries": {
-    "en": ["dior galliano green bomber", "dior green satin jacket", "christian dior oversized bomber", "dior cherry blossom jacket", "dior 2003 bomber", "vintage dior satin jacket green"],
-    "fr": ["blouson dior vert satin", "veste dior galliano verte"],
-    "it": ["giubbotto dior verde"],
-    "ja": ["ディオール ガリアーノ 緑 ブルゾン", "ディオール 鯉 ジャケット", "ディオール 和柄 ブルゾン"]
+    "en": [
+      "dior koi jacket",
+      "dior galliano koi",
+      "dior galliano green bomber",
+      "dior green satin jacket",
+      "christian dior oversized bomber",
+      "dior cherry blossom jacket",
+      "dior 2003 bomber",
+      "vintage dior satin jacket green"
+    ],
+    "fr": [
+      "blouson dior vert satin",
+      "veste dior galliano verte"
+    ],
+    "it": [
+      "giubbotto dior verde"
+    ],
+    "ja": [
+      "ディオール ガリアーノ 緑 ブルゾン",
+      "ディオール 鯉 ジャケット",
+      "ディオール 和柄 ブルゾン"
+    ]
   }
 }
