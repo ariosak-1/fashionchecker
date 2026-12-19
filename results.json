@@ -20364,6 +20364,686 @@
     "score": 0.045,
     "first_seen": "2026-12-18 17:00",
     "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Rick-Owens-Girdered-FlightBomber-Jacket-6b25c99eebb1a5edb3e00a6d": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Rick-Owens-Girdered-FlightBomber-Jacket-6b25c99eebb1a5edb3e00a6d",
+    "title": "Rick Owens Girdered Flight/Bomber Jacket",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25c99eebb1a5edb3e00a6d/s_wp_6b25c99eebb1a5edb3e00a6e.webp",
+    "price": "",
+    "score": 0.413,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "The listing shows a plain beige Rick Owens cropped bomber jacket, lacking the red Japanese floral print, oversized fit, and balloon kimono sleeves of the Dior reference garment."
+   },
+   "https://jp.mercari.com/item/m75396227967": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m75396227967",
+    "title": "US$ 97.22 J240 希少✨ クリスチャンディオールムッシュ ガウンコート 総柄 ベルト付",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m75396227967_1.jpg?1797681359",
+    "price": "US$ 97.22",
+    "score": 0.408,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "The listing shows a vintage Christian Dior Monsieur bathrobe/gown coat in a dark paisley pattern, which is completely unrelated in cut, print, line, and era to the FW2003 Galliano kimono bomber."
+   },
+   "https://poshmark.com/listing/Givenchy-Rockstud-Satin-Bomber-Jacket-size-US-10-FR42-6b25d3916841476e4ad85675": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Givenchy-Rockstud-Satin-Bomber-Jacket-size-US-10-FR42-6b25d3916841476e4ad85675",
+    "title": "Givenchy Rockstud Satin Bomber Jacket - size US 10, FR42",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25d3916841476e4ad85675/s_6b25d391221dcbee6ecabc92.jpg",
+    "price": "",
+    "score": 0.402,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "The listing shows a black studded Givenchy bomber jacket, which shares no brand, print, silhouette, or design details with the Dior FW2003 kimono bomber."
+   },
+   "https://poshmark.com/listing/Dries-Van-Noten-Bronze-Floral-Burnout-Duster-6b0251d05551aa2a0f67e201": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dries-Van-Noten-Bronze-Floral-Burnout-Duster-6b0251d05551aa2a0f67e201",
+    "title": "Dries Van Noten Bronze Floral Burnout Duster",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/11/21/6b0251d05551aa2a0f67e201/s_wp_6b0252034fcf26974f79eca3.webp",
+    "price": "",
+    "score": 0.401,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Different designer, color, fabric, and silhouette."
+   },
+   "https://poshmark.com/listing/Fendi-Leopard-Mink-Cashmere-Blend-Jacket-Bomber-38-6b25ee804765b0c6702db12b": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Fendi-Leopard-Mink-Cashmere-Blend-Jacket-Bomber-38-6b25ee804765b0c6702db12b",
+    "title": "Fendi Leopard Mink Cashmere Blend Jacket Bomber 38",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25ee804765b0c6702db12b/s_wp_6b25eee123139316bccbec0f.webp",
+    "price": "",
+    "score": 0.396,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "The item is an unrelated Fendi leopard mink fur cropped jacket with gray ribbed sleeves, completely differing in brand, print, material, and design from the Dior kimono bomber."
+   },
+   "https://poshmark.com/listing/Vintage-Y2K-Christian-Lacroix-Embroidered-Chinoiserie-Trench-Coat-FR-38-6b25af18221dcb8cd9c902c3": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Vintage-Y2K-Christian-Lacroix-Embroidered-Chinoiserie-Trench-Coat-FR-38-6b25af18221dcb8cd9c902c3",
+    "title": "Vintage Y2K Christian Lacroix Embroidered Chinoiserie Trench Coat FR 38",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25af18221dcb8cd9c902c3/s_6b25b7be441b19078fa7a3ca.jpg",
+    "price": "",
+    "score": 0.395,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "lookalike",
+    "confidence": 1,
+    "reason": "Checked designer, garment type, color, and print; the listing is a Christian Lacroix trench coat with Chinoiserie print, whereas the reference is a Dior Galliano bomber with Japanese print."
+   },
+   "https://poshmark.com/listing/Julie-Martin-Venzal-Handmade-Blazer-6b258bd7cf80053bd4f15e9e": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Julie-Martin-Venzal-Handmade-Blazer-6b258bd7cf80053bd4f15e9e",
+    "title": "Julie & Martin Venzal Handmade Blazer",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b258bd7cf80053bd4f15e9e/s_wp_6b258bdc5551aaa2ddc07721.webp",
+    "price": "",
+    "score": 0.388,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "The last image shows a completely different handmade blazer with tie-dye print and structured lapels, lacking any of the Dior Japanese print or balloon sleeves."
+   },
+   "https://poshmark.com/listing/Christian-Dior-Oblique-Hoodie-Jacket-Gray-XS-69df001539a1f619454f433d": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Christian-Dior-Oblique-Hoodie-Jacket-Gray-XS-69df001539a1f619454f433d",
+    "title": "Christian Dior Oblique Hoodie Jacket Gray XS",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/04/14/69df001539a1f619454f433d/s_wp_69df003be9c77df4d4033045.webp",
+    "price": "",
+    "score": 0.379,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "The listing shows a gray monogram Oblique hoodie jacket which completely differs in color, print, and silhouette from the red Japanese print kimono bomber."
+   },
+   "https://item.fril.jp/df27acc0aef6feace595a6eccbaab9b5": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/df27acc0aef6feace595a6eccbaab9b5",
+    "title": "ディオール(Dior)のディオール ウール ガリアーノ リボン装飾 コート ニット 0H24811AM545 ホワイト×ライトブルー XS【中古】(ニット/セーター)",
+    "image_url": "https://img.fril.jp/img/872413808/m/3036286305.jpg?1797589277",
+    "price": "",
+    "score": 0.377,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Checked material, color, and silhouette; the listing shows a white and light blue knit coat with ribbon trim rather than the red satin Japanese print bomber."
+   },
+   "https://poshmark.com/listing/Zara-velvet-kimono-6b25bb62b9dd70d75f4aa7c6": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Zara-velvet-kimono-6b25bb62b9dd70d75f4aa7c6",
+    "title": "Zara velvet kimono",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25bb62b9dd70d75f4aa7c6/s_wp_6b25bb8eab650b76eadefb40.webp",
+    "price": "",
+    "score": 0.372,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Checked the fabric, color, cut, and garment type; the listing is a beige velvet coat rather than a red satin kimono bomber."
+   },
+   "https://poshmark.com/listing/Dior-Jacket-Silk-Zip-Up-Oversized-Leopard-Print-Navy-XS-6ad212819b24d08851812c12": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Jacket-Silk-Zip-Up-Oversized-Leopard-Print-Navy-XS-6ad212819b24d08851812c12",
+    "title": "Dior Jacket Silk Zip Up Oversized Leopard Print Navy XS",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/10/16/6ad212819b24d08851812c12/s_6ad2138fa0b935b0de081d08.jpeg",
+    "price": "",
+    "score": 0.351,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "lookalike",
+    "confidence": 1.0,
+    "reason": "The listed item is a navy leopard print jacket rather than the red Japanese motif kimono bomber."
+   },
+   "https://poshmark.com/listing/Dior-Jacket-White-6b25b208cb00f35972460e70": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Jacket-White-6b25b208cb00f35972460e70",
+    "title": "Dior Jacket White",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25b208cb00f35972460e70/s_wp_6b25b22c221dcb416dc929e9.webp",
+    "price": "",
+    "score": 0.35,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "lookalike",
+    "confidence": 1,
+    "reason": "checked the color, print pattern, and silhouette against the reference kimono bomber and found a completely different white and black cannage-pattern jacket."
+   },
+   "https://item.fril.jp/4b85e943fb175726122b70e926781095": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/4b85e943fb175726122b70e926781095",
+    "title": "クリスチャンディオール(Christian Dior)のクリスチャンディオール 05AW ラムスキン レザー ガリアーノ期 フラワー刺繍 ヴィンテージ加工 ロング コート アウター 5A14088140 ブラウン 36【中古】(その他)",
+    "image_url": "https://img.fril.jp/img/872382869/m/3036091982.jpg?1797583766",
+    "price": "",
+    "score": 0.348,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "same_collection",
+    "confidence": 0.85,
+    "reason": "Checked the designer and era, confirming it is Galliano-era Christian Dior from a similar mid-2000s timeframe featuring floral embroidery details."
+   },
+   "https://poshmark.com/listing/Cline-by-Phoebe-Philo-Resort-2012-Floral-Blazer-FR-38-6b25c80ab75e9f76fe76e6d5": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Cline-by-Phoebe-Philo-Resort-2012-Floral-Blazer-FR-38-6b25c80ab75e9f76fe76e6d5",
+    "title": "Céline by Phoebe Philo Resort 2012 Floral Blazer FR 38",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25c80ab75e9f76fe76e6d5/s_wp_6b25d42d51d13aee2aa59ba7.webp",
+    "price": "",
+    "score": 0.348,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Checked the brand, season, garment type, and print: the listing is a Céline by Phoebe Philo floral blazer from a completely different collection, featuring a different black-and-orange floral print and tailored blazer cut rather than the Dior Galliano red satin Japanese-print bomber."
+   },
+   "https://poshmark.com/listing/Dior-Polyester-Jacket-Khaki-46-6afcb2a8705826e228c8fffb": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Polyester-Jacket-Khaki-46-6afcb2a8705826e228c8fffb",
+    "title": "Dior Polyester Jacket Khaki 46",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/11/17/6afcb2a8705826e228c8fffb/s_6b260de37625b1e7a4ad3942.jpg",
+    "price": "",
+    "score": 0.342,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Checked the khaki quilted jacket against the red satin kimono bomber; the color, fabric, print, and silhouette completely differ."
+   },
+   "https://poshmark.com/listing/John-Paul-Richard-Pure-Silk-Satin-Bomber-Jacket-6b25cd29fc6d1e3ef0111c89": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/John-Paul-Richard-Pure-Silk-Satin-Bomber-Jacket-6b25cd29fc6d1e3ef0111c89",
+    "title": "John Paul Richard Pure Silk Satin Bomber Jacket",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25cd29fc6d1e3ef0111c89/s_wp_6b25cd2ac9ddec872eeeb198.webp",
+    "price": "",
+    "score": 0.341,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Checked the brand, color, fabric print, and silhouette; the listing is a plain cream-colored bomber jacket from an unrelated brand."
+   },
+   "https://poshmark.com/listing/Dior-Wool-Plan-de-Paris-Zip-Up-Bomber-Jacket-Top-Black-34-6b25ea2cd721de292eee71ea": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Wool-Plan-de-Paris-Zip-Up-Bomber-Jacket-Top-Black-34-6b25ea2cd721de292eee71ea",
+    "title": "Dior Wool Plan de Paris Zip Up Bomber Jacket Top Black 34",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25ea2cd721de292eee71ea/s_wp_6b25ea5613a64766c19c3500.webp",
+    "price": "",
+    "score": 0.336,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "lookalike",
+    "confidence": 0.99,
+    "reason": "The listed garment is a modern Christian Dior 'Plan de Paris' map-printed jacket, which shares the brand and bomber style but features a completely different print, silhouette, and season."
+   },
+   "https://auctions.yahoo.co.jp/jp/auction/r1256844417": {
+    "source": "Yahoo Auctions JP",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/r1256844417",
+    "title": "Dior Homme ディオール オム マウンテン パーカー 42 カーキ メンズ 正規品 26-JK074IT",
+    "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/0efc0a8c95e432bf32cd5b70e29e10aa4abbf8598e6360f52179746814229b0a/i-img800x478-17976452160595iqox9k34.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "price": "",
+    "score": 0.334,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1,
+    "reason": "The listing is for an unrelated khaki Dior Homme parka, whereas the reference garment is a red satin Japanese-print kimono bomber from Galliano's FW2003 collection."
+   },
+   "https://jp.mercari.com/item/m72827993990": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m72827993990",
+    "title": "US$ 290.75 【美品】Christian Dior 半袖 ジャケット ダブル ストライプ L",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m72827993990_1.jpg?1797591510",
+    "price": "US$ 290.75",
+    "score": 0.315,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "no",
+    "confidence": 1.0,
+    "reason": "Checked garment type, pattern, and construction; the listing is a striped short-sleeve jacket which completely differs from the red satin Japanese print bomber."
+   },
+   "https://poshmark.com/listing/Dior-Jacket-Zip-Up-Oversized-Leopard-Print-Silk-Navy-XS-6abe953242b6ad28172ba4c0": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Jacket-Zip-Up-Oversized-Leopard-Print-Silk-Navy-XS-6abe953242b6ad28172ba4c0",
+    "title": "Dior Jacket Zip Up Oversized Leopard Print Silk Navy XS",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/10/01/6abe953242b6ad28172ba4c0/s_6abe9626e912b35cad65b110.jpeg",
+    "price": "",
+    "score": 0.312,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "lookalike",
+    "confidence": 1.0,
+    "reason": "The listing is a navy leopard print silk bomber with a completely different print, colorway, and cut compared to the red Japanese-print kimono bomber."
+   },
+   "https://poshmark.com/listing/Dior-Hooded-Windbreaker-Black-White-Medium-6b2612c48091ef7bd79c33f8": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Hooded-Windbreaker-Black-White-Medium-6b2612c48091ef7bd79c33f8",
+    "title": "Dior Hooded Windbreaker Black & White Medium",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b2612c48091ef7bd79c33f8/s_6b26138117a3c4fc55f01ae5.jpg",
+    "price": "",
+    "score": 0.308,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Persephone-Kimono-by-Aggel-6b256940cb00f3dfdc1bdb35": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Persephone-Kimono-by-Aggel-6b256940cb00f3dfdc1bdb35",
+    "title": "Persephone Kimono by Aggel",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b256940cb00f3dfdc1bdb35/s_wp_6b256bb0a1bf20ae3709d6e4.webp",
+    "price": "",
+    "score": 0.297,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Vintage-spinash-paris-bomber-jacket-6b25615d9d7e08bcc86304c6": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Vintage-spinash-paris-bomber-jacket-6b25615d9d7e08bcc86304c6",
+    "title": "Vintage spinash paris bomber jacket",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25615d9d7e08bcc86304c6/s_wp_6b25615e7aaa646138c86e6b.webp",
+    "price": "",
+    "score": 0.294,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://auctions.yahoo.co.jp/jp/auction/s1256105130": {
+    "source": "Yahoo Auctions JP",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/s1256105130",
+    "title": "クリスチャンディオール ムッシュ 総柄 ロングガウン ヴィンテージ",
+    "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0212/user/f13ad9a4a9eadc10e01d9fe2719d8a937068eeb11d16c69bf67514eb8631edd0/i-img1200x1200-17971758573443mv2tvm26.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "price": "",
+    "score": 0.294,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://jp.mercari.com/item/m90721918445": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m90721918445",
+    "title": "US$ 258.95 Christian Dior Tシャツ ガリアーノ 刺繍 ブラック 38",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m90721918445_1.jpg?1781432565",
+    "price": "US$ 258.95",
+    "score": 0.292,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/841e8cd9fe9c9779c21d910fc395a822": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/841e8cd9fe9c9779c21d910fc395a822",
+    "title": "ディオール(Dior)のディオール 97年 ガリアーノ期 シルク フラワーボタン フラワープリント ブラウス ピンク系 38【中古】(シャツ/ブラウス(長袖/七分))",
+    "image_url": "https://img.fril.jp/img/872379889/m/3036065556.jpg?1797583095",
+    "price": "",
+    "score": 0.284,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://jp.mercari.com/item/m38468235576": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m38468235576",
+    "title": "US$ 1,338.24 クリスチャンディオール 08AW ラムレザー 2way ブルゾン 44 ブラウン",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m38468235576_1.jpg?1797518903",
+    "price": "US$ 1,338.24",
+    "score": 0.281,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://jp.mercari.com/item/m90410792717": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m90410792717",
+    "title": "US$ 19.46 桜花爛漫 XL 和柄 ドラゴン",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m90410792717_1.jpg?1797677719",
+    "price": "US$ 19.46",
+    "score": 0.269,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/ddd17aac6f98246a294e322779d02b57": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/ddd17aac6f98246a294e322779d02b57",
+    "title": "クリスチャンディオール(Christian Dior)のクリスチャンディオール ガリアーノ期 シルク シースルー ブラウス シャツ 長袖 ブラック F36【中古】(シャツ/ブラウス(長袖/七分))",
+    "image_url": "https://img.fril.jp/img/872376948/m/3036041110.jpg?1797582419",
+    "price": "",
+    "score": 0.265,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://jp.mercari.com/shops/product/2JMLVxwsTXaMumjX8zPt32": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/shops/product/2JMLVxwsTXaMumjX8zPt32",
+    "title": "US$ 1,107.19 クリスチャンディオール CHRISTIAN DIOR 321V31A1304 ジャケット",
+    "image_url": "https://assets.mercari-shops-static.com/-/small/plain/2Jb6VRfHCgRs6qFHWJSbWs.jpg@webp",
+    "price": "US$ 1,107.19",
+    "score": 0.26,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/30b5153e7b1c3ad0db907db5346d83d5": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/30b5153e7b1c3ad0db907db5346d83d5",
+    "title": "クリスチャンディオール(Christian Dior)の極美品 Christian Dior クリスチャンディオール Vネック半袖Tシャツ 6P16155471 サイズ40 マルチカラー ガリアーノ期 総柄 中古 4b010383(Tシャツ(半袖/袖なし))",
+    "image_url": "https://img.fril.jp/img/872312006/m/3035574832.jpg?1797571716",
+    "price": "",
+    "score": 0.257,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/09a8320e2e97b7de99ec355dd4ab9a74": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/09a8320e2e97b7de99ec355dd4ab9a74",
+    "title": "クリスチャンディオール(Christian Dior)の極美品 CHRISTIAN DIOR クリスチャンディオール ガリアーノ期 KAOS Tシャツ 4P16155205 グレ― グラフィック 40 中古 4c075638(Tシャツ(半袖/袖なし))",
+    "image_url": "https://img.fril.jp/img/872353045/m/3035878333.jpg?1797578230",
+    "price": "",
+    "score": 0.251,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Dior-Vintage-Jacket-Cropped-Length-6a8aa7fd0b34bbd8d64109f4": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Vintage-Jacket-Cropped-Length-6a8aa7fd0b34bbd8d64109f4",
+    "title": "Dior Vintage Jacket Cropped Length",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/08/23/6a8aa7fd0b34bbd8d64109f4/s_wp_6a8aa860de48838e55db2788.webp",
+    "price": "",
+    "score": 0.249,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/1dec8a4ee44e06f4ef8aa7afdea40a38": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/1dec8a4ee44e06f4ef8aa7afdea40a38",
+    "title": "ガリアーノ(GALLIANO)のガリアーノ レーヨン コットン 長袖 シャツジャケット ブラウス トップス ブラック 34【中古】(シャツ/ブラウス(長袖/七分))",
+    "image_url": "https://img.fril.jp/img/872346243/m/3035840480.jpg?1797577330",
+    "price": "",
+    "score": 0.247,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/b3c698526158a6f25f1bed07cf54cb4f": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/b3c698526158a6f25f1bed07cf54cb4f",
+    "title": "ディオール(Dior)のディオール 2011AW ガリアーノ期 ラムレザー ニット切替 ワンピース ドレス 1A24635AM525 ブラック M【中古】(その他)",
+    "image_url": "https://img.fril.jp/img/872331279/m/3035718835.jpg?1797574892",
+    "price": "",
+    "score": 0.246,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/f52d97c6a8b2496080af1ac4234e1368": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/f52d97c6a8b2496080af1ac4234e1368",
+    "title": "ディオール(Dior)の極美品 Christian Dior クリスチャンディオール ダウン ガリアーノ期 ジャケット 4H12088510 サイズ38 ブラック 中古 4b012161(ダウンジャケット)",
+    "image_url": "https://img.fril.jp/img/872332660/m/3035726501.jpg?1797575080",
+    "price": "",
+    "score": 0.246,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://auctions.yahoo.co.jp/jp/auction/w1246640643": {
+    "source": "Yahoo Auctions JP",
+    "url": "https://auctions.yahoo.co.jp/jp/auction/w1246640643",
+    "title": "05AW Dior Homme L-zip レザージャケット 46 エディ期 フランス製",
+    "image_url": "https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0210/user/8553e766fd947dc313e49a4e9f8ba10da6e113c8f16fabc7ea139e62249880d6/i-img1200x1200-17908368972122xlzlrb35.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200",
+    "price": "",
+    "score": 0.235,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Dior-Wool-Jacket-White-6b24936d78e01d37a64bbf89": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Wool-Jacket-White-6b24936d78e01d37a64bbf89",
+    "title": "Dior Wool Jacket White",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/17/6b24936d78e01d37a64bbf89/s_6b2608281ae1ad3dbad34f15.jpg",
+    "price": "",
+    "score": 0.228,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/92a76b76827507db5465c8438710d86c": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/92a76b76827507db5465c8438710d86c",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior クリスチャンディオール フーデッドベスト 3PI2022042 ミリタリー カーキ ヴィンテージ ガリアーノ期 美品 中古 4a006870(ベスト/ジレ)",
+    "image_url": "https://img.fril.jp/img/872239911/m/3035063603.jpg?1797560624",
+    "price": "",
+    "score": 0.22,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/8bcaebed1de19e4326896861ac7e9265": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/8bcaebed1de19e4326896861ac7e9265",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior カジュアルジャケット L 紫 【古着】【中古】【送料無料】(テーラードジャケット)",
+    "image_url": "https://img.fril.jp/img/872438044/m/3036424003.jpg?1797593656",
+    "price": "",
+    "score": 0.216,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Dior-Wool-Knit-Jacket-Black-Family-6b03ec596bb7d68f988c7b43": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Wool-Knit-Jacket-Black-Family-6b03ec596bb7d68f988c7b43",
+    "title": "Dior Wool Knit Jacket Black Family",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/11/22/6b03ec596bb7d68f988c7b43/s_6b265235b9dd707c684ff658.jpg",
+    "price": "",
+    "score": 0.211,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Chanel-AW-Jacket-Cotton-Red-34-6b25aa181b613ad424708de4": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Chanel-AW-Jacket-Cotton-Red-34-6b25aa181b613ad424708de4",
+    "title": "Chanel AW Jacket Cotton Red 34",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25aa181b613ad424708de4/s_wp_6b25aa49441b193796a70140.webp",
+    "price": "",
+    "score": 0.211,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/82fa7cc196caf7bbc1aad052007f36a6": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/82fa7cc196caf7bbc1aad052007f36a6",
+    "title": "クリスチャンディオール(Christian Dior)のクリスチャンディオール 00SS 2000 ガリアーノ期 デニム ステッチ ワンピース 半袖 0E12066172 インディゴ 40【中古】(ひざ丈ワンピース)",
+    "image_url": "https://img.fril.jp/img/872381186/m/3036071264.jpg?1797583257",
+    "price": "",
+    "score": 0.206,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/8c186638ca28664d85ff02d85e2c1ffe": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/8c186638ca28664d85ff02d85e2c1ffe",
+    "title": "ディオール(Dior)のDIOR ディオール テーラードジャケット Tailored Jacket 193C261A4451 ブルー サイズ48 コットン100% 美品 中古 4a001051(その他)",
+    "image_url": "https://img.fril.jp/img/872286362/m/3035397360.jpg?1797567877",
+    "price": "",
+    "score": 0.202,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/64f2ad37980da1a46d6e233430a0f919": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/64f2ad37980da1a46d6e233430a0f919",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior ブルゾン（その他） S カーキ 【古着】【中古】【送料無料】(その他)",
+    "image_url": "https://img.fril.jp/img/872417762/m/3036307789.jpg?1797589885",
+    "price": "",
+    "score": 0.201,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/f45b95630838584e3b437ec7d1213e66": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/f45b95630838584e3b437ec7d1213e66",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior クリスチャンディオール ブルゾン（その他） S 白 【古着】【中古】【送料無料】(その他)",
+    "image_url": "https://img.fril.jp/img/872390314/m/3036139380.jpg?1797585022",
+    "price": "",
+    "score": 0.195,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/d58776e055ba4b26ad246d2c025acc29": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/d58776e055ba4b26ad246d2c025acc29",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior カジュアルジャケット S 紺 【古着】【中古】【送料無料】(テーラードジャケット)",
+    "image_url": "https://img.fril.jp/img/872567893/m/3037303606.jpg?1797638571",
+    "price": "",
+    "score": 0.193,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://jp.mercari.com/item/m43081778375": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m43081778375",
+    "title": "US$ 128.50 ★Christian Dior★ ヴィンテージ ノーカラー ジャケット",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m43081778375_1.jpg?1794614337",
+    "price": "US$ 128.50",
+    "score": 0.178,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Dior-Italian-Blue-Denim-Jeans-Jacket-Fashion-Luxury-Designer-Women-Size-6-8-6b260544a2c540f37414550e": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Italian-Blue-Denim-Jeans-Jacket-Fashion-Luxury-Designer-Women-Size-6-8-6b260544a2c540f37414550e",
+    "title": "Dior Italian Blue Denim Jeans Jacket Fashion Luxury Designer Women Size 6 - 8",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b260544a2c540f37414550e/s_wp_6b26136970333f8e7dab0f7c.webp",
+    "price": "",
+    "score": 0.173,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/e156cf6bcb771d12ba7f25789f75297b": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/e156cf6bcb771d12ba7f25789f75297b",
+    "title": "クリスチャンディオール(Christian Dior)の古着 クリスチャンディオール Christian Dior MONSIEUR 千鳥格子柄 テーラードジャケット USA製 メンズL相当/daa000307(テーラードジャケット)",
+    "image_url": "https://img.fril.jp/img/872266550/m/3035264760.jpg?1797565050",
+    "price": "",
+    "score": 0.153,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/1d39e1eadd65dc49caad7209b5827a08": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/1d39e1eadd65dc49caad7209b5827a08",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior ジャケット（その他） S 黒 【古着】【中古】【送料無料】(その他)",
+    "image_url": "https://img.fril.jp/img/872391884/m/3036151153.jpg?1797585381",
+    "price": "",
+    "score": 0.153,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/d618ccadb3f47b0848c279b1f21b8aa7": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/d618ccadb3f47b0848c279b1f21b8aa7",
+    "title": "クリスチャンディオール(Christian Dior)の古着 クリスチャンディオール Christian Dior MONSIEUR ストライプ柄 ヘリンボーン ウールテーラードジャケット メンズL相当/daa000588(テーラードジャケット)",
+    "image_url": "https://img.fril.jp/img/872341508/m/3035803257.jpg?1797576572",
+    "price": "",
+    "score": 0.147,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/e04dca811794a5b3e64e42e78f510abb": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/e04dca811794a5b3e64e42e78f510abb",
+    "title": "クリスチャンディオール(Christian Dior)の古着 Christian Dior クリスチャンディオール 90s 日本製 オールド テーラードジャケット S グレー メンズ(テーラードジャケット)",
+    "image_url": "https://img.fril.jp/img/872548800/m/3037162192.jpg?1797631515",
+    "price": "",
+    "score": 0.14,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://poshmark.com/listing/Dior-Jacket-6b25a2c543ca2b263b90a1b9": {
+    "source": "Poshmark",
+    "url": "https://poshmark.com/listing/Dior-Jacket-6b25a2c543ca2b263b90a1b9",
+    "title": "Dior Jacket",
+    "image_url": "https://di2ponv0v5otw.cloudfront.net/posts/2026/12/18/6b25a2c543ca2b263b90a1b9/s_wp_6b25a2c543ca2b263b90a1ba.webp",
+    "price": "",
+    "score": 0.137,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/608d8d99618d28b4d2e3dd146cb0a8ff": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/608d8d99618d28b4d2e3dd146cb0a8ff",
+    "title": "クリスチャンディオール(Christian Dior)のクリスチャンディオール ガリアーノ期 2007 ウール ロゴボタン タートルネック ニット セーター アンサンブル 長袖 パープル L【中古】(アンサンブル)",
+    "image_url": "https://img.fril.jp/img/872388167/m/3036121355.jpg?1797584525",
+    "price": "",
+    "score": 0.132,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/c0bc1831260601224a26be21130da375": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/c0bc1831260601224a26be21130da375",
+    "title": "クリスチャンディオール(Christian Dior)の希少✨Christian Dior ミュール ガリアーノ期 Y2K size37(ミュール)",
+    "image_url": "https://img.fril.jp/img/872441636/m/3036449794.jpg?1797594406",
+    "price": "",
+    "score": 0.129,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/39bd355cb57503b44eee7688f52d03af": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/39bd355cb57503b44eee7688f52d03af",
+    "title": "クリスチャンディオール(Christian Dior)の極美品 Christian Dior クリスチャンディオール ガリアーノ期 サドルポーチ アクセサリーポーチ MC1001 デニム 中古 4b008585(ポーチ)",
+    "image_url": "https://img.fril.jp/img/872334885/m/3035747358.jpg?1797575552",
+    "price": "",
+    "score": 0.119,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/b9c530fb5f10e7379913d4b99135683d": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/b9c530fb5f10e7379913d4b99135683d",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior クリスチャンディオール ガリアーノ期 アーカイブ ユーティリティレザースカート ブラック 美品 中古 4b008781(その他)",
+    "image_url": "https://img.fril.jp/img/872334909/m/3035750842.jpg?1797575615",
+    "price": "",
+    "score": 0.117,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/2267585ba14bfac64684ab816c5dfe58": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/2267585ba14bfac64684ab816c5dfe58",
+    "title": "クリスチャンディオール(Christian Dior)のChristian Dior クリスチャンディオール ガウチョショルダーバッグ ガリアーノ期 26-MA-0066 ベージュ メタリックレザー 美品 中古 4a003543(ハンドバッグ)",
+    "image_url": "https://img.fril.jp/img/872278253/m/3035344669.jpg?1797566607",
+    "price": "",
+    "score": 0.104,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/d2171f8018956a034ed3f3faf6877fd6": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/d2171f8018956a034ed3f3faf6877fd6",
+    "title": "ディオール(Dior)の極美品 Dior ディオール ガリアーノ期 限定品 希少 ハンドバッグ ミニボストンバッグ 刺繍 ビジュー ベージュ 藁 レザー 中古 4b005253(ハンドバッグ)",
+    "image_url": "https://img.fril.jp/img/872348084/m/3035842953.jpg?1797577384",
+    "price": "",
+    "score": 0.103,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/bea32d3ef6ace22824422f0050dd6c36": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/bea32d3ef6ace22824422f0050dd6c36",
+    "title": "ディオール(Dior)のディオール ガリアーノ期 サドル SADDLE レザー ニュースペーパー プリント 総柄 新聞柄 ハンドバッグ ホワイト ブラック ゴールド【中古】(ハンドバッグ)",
+    "image_url": "https://img.fril.jp/img/872334430/m/3035740558.jpg?1797575396",
+    "price": "",
+    "score": 0.099,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/cfe472cbb1f9b4db0f4919904aede853": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/cfe472cbb1f9b4db0f4919904aede853",
+    "title": "クリスチャンディオール(Christian Dior)のクリスチャンディオール Christian Dior ハンドバッグ ガリアーノ期 レザー レッド レディース 送料無料【中古】 90335k(ハンドバッグ)",
+    "image_url": "https://img.fril.jp/img/872259325/m/3035198487.jpg?1797563645",
+    "price": "",
+    "score": 0.093,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://item.fril.jp/c727b65bf8268ced7b78fef1e8202e4c": {
+    "source": "Rakuten Rakuma",
+    "url": "https://item.fril.jp/c727b65bf8268ced7b78fef1e8202e4c",
+    "title": "クリスチャンディオール(Christian Dior)の極美品 Christian Dior クリスチャンディオール ガリアーノ期 ストリートシック ホーボー ショルダーバッグ ラムスキン ブラウン 中古 4b008332(ショルダーバッグ)",
+    "image_url": "https://img.fril.jp/img/872334862/m/3035744504.jpg?1797575497",
+    "price": "",
+    "score": 0.088,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
+   },
+   "https://jp.mercari.com/item/m87109498993": {
+    "source": "Mercari Japan",
+    "url": "https://jp.mercari.com/item/m87109498993",
+    "title": "US$ 10.90 Christian Dior ネクタイピン ゴールド シルバー ディオール",
+    "image_url": "https://static.mercdn.net/thumb/item/webp/m87109498993_1.jpg?1797689070",
+    "price": "US$ 10.90",
+    "score": 0.035,
+    "first_seen": "2026-12-19 15:50",
+    "verdict": "not_shortlisted"
    }
   },
   "dior-fw03-koi-bomber": {
@@ -41719,5 +42399,5 @@
    }
   }
  },
- "last_run": "2026-12-18 17:18 UTC"
+ "last_run": "2026-12-19 15:58 UTC"
 }
